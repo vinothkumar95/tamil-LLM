@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+tamil_gpt_step19500.pt
+corpus.txt
+corpus_ids.txt
+tamil_clean.txt
